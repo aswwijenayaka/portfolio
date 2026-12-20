@@ -235,15 +235,24 @@ document.getElementById("print-cv-btn")?.addEventListener("click", () => {
 
 const contactForm = document.getElementById("contact-form");
 const formErrorMsg = document.getElementById("form-error-msg");
+const formSuccessMsg = document.getElementById("form-success-msg");
+const submitBtn = document.getElementById("contact-submit-btn");
 
 function validateContactForm() {
   const nameEl = document.getElementById("sender-name");
   const emailEl = document.getElementById("sender-email");
   const msgEl = document.getElementById("sender-message");
+  const websiteEl = document.getElementById("sender-website");
 
   const name = nameEl?.value.trim() || "";
   const email = emailEl?.value.trim() || "";
   const message = msgEl?.value.trim() || "";
+  const website = websiteEl?.value || "";
+
+  if (formSuccessMsg) {
+    formSuccessMsg.hidden = true;
+    formSuccessMsg.textContent = "";
+  }
 
   if (!name || !email || !message) {
     if (formErrorMsg) {
@@ -268,20 +277,50 @@ function validateContactForm() {
     formErrorMsg.textContent = "";
   }
 
-  return { name, email, message };
+  return { name, email, message, website };
 }
 
-contactForm?.addEventListener("submit", (e) => {
+contactForm?.addEventListener("submit", async (e) => {
   e.preventDefault();
   const data = validateContactForm();
   if (!data) return;
 
-  const subject = encodeURIComponent(`QA Opportunity Inquiry — from ${data.name}`);
-  const body = encodeURIComponent(
-    `Hello Sanduni,\n\n${data.message}\n\nBest regards,\n${data.name}\n${data.email}`
-  );
-  window.location.href = `mailto:sanduniwidurangika@gmail.com?subject=${subject}&body=${body}`;
-  notify("Opening email draft…");
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending…";
+  }
+
+  try {
+    const res = await fetch("/api/contact", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+
+    const payload = await res.json().catch(() => ({}));
+
+    if (!res.ok || !payload.ok) {
+      throw new Error(payload.error || "Could not send message. Please try again.");
+    }
+
+    contactForm.reset();
+    if (formSuccessMsg) {
+      formSuccessMsg.hidden = false;
+      formSuccessMsg.textContent = "Message sent! Sanduni will receive it in her inbox shortly.";
+    }
+    notify("Message sent directly to Sanduni's inbox!");
+  } catch (err) {
+    if (formErrorMsg) {
+      formErrorMsg.hidden = false;
+      formErrorMsg.textContent =
+        err instanceof Error ? err.message : "Could not send message right now.";
+    }
+  } finally {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Send Message";
+    }
+  }
 });
 
 document.getElementById("copy-message-btn")?.addEventListener("click", () => {

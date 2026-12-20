@@ -1086,11 +1086,31 @@ h1, h2, h3, h4, p, figure, dl, dd {
 
 .form-error {
   font-size: 0.83rem;
+  color: #f87171;
+  background: rgba(239, 68, 68, 0.12);
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  padding: 0.55rem 0.78rem;
+  border-radius: var(--radius-sm);
+}
+
+:root:has(> head > meta[name="color-scheme"][content="light"]) .form-error {
   color: #b42318;
   background: #fef3f2;
-  border: 1px solid #fecdca;
-  padding: 0.5rem 0.75rem;
+  border-color: #fecdca;
+}
+
+.form-success {
+  font-size: 0.83rem;
+  color: var(--sage);
+  background: var(--sage-soft);
+  border: 1px solid var(--sage-border);
+  padding: 0.55rem 0.78rem;
   border-radius: var(--radius-sm);
+}
+
+.btn-pill[disabled] {
+  opacity: 0.6;
+  cursor: wait;
 }
 
 .form-buttons {

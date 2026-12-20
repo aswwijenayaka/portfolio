@@ -5,7 +5,7 @@
   "type": "module",
   "description": "Software Quality Assurance Engineer portfolio for Sanduni Wijenayake",
   "scripts": {
-    "start": "python3 -m http.server 4173",
+    "start": "node --env-file-if-exists=.env.local dev-server.mjs",
     "build": "echo 'Static site ready for deployment'",
     "test:e2e": "playwright test"
   },

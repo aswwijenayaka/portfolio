@@ -493,6 +493,12 @@
           <form id="contact-form" class="minimal-form" novalidate>
             <p class="form-caption" id="contact-form-hint">Send a direct note</p>
 
+            <!-- Anti-spam honeypot field -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="sender-website">Website</label>
+              <input id="sender-website" name="website" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
             <div class="form-field">
               <label for="sender-name">Name</label>
               <input id="sender-name" name="name" type="text" autocomplete="name" required placeholder="Your name">
@@ -509,9 +515,10 @@
             </div>
 
             <p id="form-error-msg" class="form-error" role="alert" hidden></p>
+            <p id="form-success-msg" class="form-success" role="status" hidden></p>
 
             <div class="form-buttons">
-              <button type="submit" class="btn-pill btn-ink">Send via Email</button>
+              <button type="submit" id="contact-submit-btn" class="btn-pill btn-ink">Send Message</button>
               <button type="button" id="copy-message-btn" class="btn-pill btn-outline">Copy Message</button>
             </div>
           </form>
