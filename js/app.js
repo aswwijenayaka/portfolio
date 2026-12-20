@@ -229,6 +229,16 @@ for (const btn of document.querySelectorAll(".copy-email-btn")) {
   });
 }
 
+for (const link of document.querySelectorAll(".focus-form-link")) {
+  link.addEventListener("click", (e) => {
+    e.preventDefault();
+    const nameInput = document.getElementById("sender-name");
+    nameInput?.scrollIntoView({ behavior: "smooth", block: "center" });
+    nameInput?.focus();
+    notify("Write your message right here to send directly through the website");
+  });
+}
+
 document.getElementById("print-cv-btn")?.addEventListener("click", () => {
   window.print();
 });
