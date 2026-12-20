@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <script>
+    try {
+      const saved = localStorage.getItem("editorial-scheme");
+      if (saved === "light" || saved === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = saved;
+      }
+    } catch {}
+  </script>
+  <title>Sanduni Wijenayake — Software Quality Assurance Engineer</title>
+  <meta name="description" content="Portfolio of Sanduni Wijenayake, Software Quality Assurance Engineer specializing in manual functional testing, Playwright and Selenium test automation, GitHub Copilot-assisted QA, and Jira release sign-off.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FAF9F5' stroke='%23E5E2DA' stroke-width='2'/%3E%3Cpath d='M20 33l8 8 16-18' stroke='%231F5C44' stroke-width='5' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
+
+  <div id="live-announcer" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+  <div id="toast-container" class="toast-container" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="wordmark">
+        <span class="wordmark-name">Sanduni Wijenayake</span>
+        <span class="wordmark-role">Quality Assurance</span>
+      </a>
+
+      <nav aria-label="Primary" class="primary-nav">
+        <ul class="nav-list">
+          <li><a href="#about">Approach</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#expertise">Expertise</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="print-cv-btn" class="btn-pill btn-outline">
+          Print CV
+        </button>
+        <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle light or dark reading theme">
+          <svg class="icon-moon" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+          </svg>
+          <svg class="icon-sun" aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- EDITORIAL HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-main">
+            <div class="status-eyebrow">
+              <span class="verified-dot" aria-hidden="true"></span>
+              <span>Software Quality Assurance Engineer · Manual &amp; Automated Testing</span>
+            </div>
+
+            <h1 id="main-heading" tabindex="-1" class="hero-headline">
+              Thoughtful verification and <em>calm precision</em> for dependable software releases.
+            </h1>
+
+            <p class="hero-lead">
+              I’m <strong>Sanduni Wijenayake</strong>, a B.Sc. (Hons) Software Engineering graduate from <strong>NSBM Green University</strong> (University of Plymouth) combining strong programming fundamentals with meticulous manual testing, <strong>Playwright</strong> &amp; <strong>Selenium</strong> automation, <strong>GitHub Copilot</strong>-assisted test authoring, and structured <strong>Jira</strong> defect workflows.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#contact" class="btn-pill btn-ink">Get in touch</a>
+              <button type="button" class="btn-pill btn-subtle copy-email-btn" data-email="sanduniwidurangika@gmail.com">
+                Copy email
+              </button>
+              <a href="https://www.linkedin.com/in/sanduni-wijenayaka-508594216/" target="_blank" rel="noopener noreferrer" class="text-link">
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://github.com/aswwijenayaka" target="_blank" rel="noopener noreferrer" class="text-link">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <aside class="hero-portrait" aria-label="Sanduni Wijenayake portrait">
+            <figure class="portrait-open">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <img
+                src="assets/sanduni-portrait.png?v=3"
+                alt="Sanduni Wijenayake"
+                width="1024"
+                height="980"
+                class="portrait-img"
+                fetchpriority="high"
+              >
+              <figcaption class="portrait-signature">
+                <span class="verified-tag">
+                  <svg aria-hidden="true" viewBox="0 0 20 20" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.5 10.5l3.5 3.5 7.5-8"/>
+                  </svg>
+                  QA Verified
+                </span>
+                <span class="signature-text">Colombo / Ginigathena, Sri Lanka</span>
+              </figcaption>
+            </figure>
+          </aside>
+        </div>
+
+        <!-- SWISS SUMMARY STRIP -->
+        <dl class="swiss-highlights">
+          <div class="highlight-item">
+            <dt>Core Practice</dt>
+            <dd>Manual &amp; Functional QA</dd>
+          </div>
+          <div class="highlight-item">
+            <dt>Test Automation</dt>
+            <dd>Playwright &amp; Selenium</dd>
+          </div>
+          <div class="highlight-item">
+            <dt>Defect Lifecycle</dt>
+            <dd>Jira Triage to Sign-Off</dd>
+          </div>
+          <div class="highlight-item">
+            <dt>Academic Degree</dt>
+            <dd>B.Sc. (Hons) Software Eng.</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- 01 / QUALITY APPROACH -->
+    <section id="about" class="editorial-section">
+      <div class="container swiss-grid">
+        <div class="section-index">
+          <span class="index-num">01</span>
+          <h2>Quality Craft</h2>
+        </div>
+
+        <div class="section-content">
+          <p class="editorial-statement">
+            Quality assurance works best when it bridges user empathy and engineering clarity—catching subtle edge cases early while keeping release cycles fast and predictable.
+          </p>
+
+          <div class="pillars-grid">
+            <article class="pillar-item">
+              <span class="pillar-num">I. Functional Depth</span>
+              <h3>Thorough Manual Verification</h3>
+              <p>Validating user flows, boundary conditions, and cross-functional acceptance criteria across web and enterprise platforms before deployment.</p>
+            </article>
+
+            <article class="pillar-item">
+              <span class="pillar-num">II. Reliable Automation</span>
+              <h3>Playwright &amp; Selenium Coverage</h3>
+              <p>Translating high-value regression paths into clean, repeatable Playwright and Selenium scripts—accelerated with GitHub Copilot—to shorten turnaround times and safeguard releases.</p>
+            </article>
+
+            <article class="pillar-item">
+              <span class="pillar-num">III. Clear Sign-Off</span>
+              <h3>Collaborative Defect Resolution</h3>
+              <p>Authoring structured, reproducible defect logs in Jira and partnering closely with developers from root cause to final release sign-off.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / EXPERIENCE -->
+    <section id="experience" class="editorial-section">
+      <div class="container swiss-grid">
+        <div class="section-index">
+          <span class="index-num">02</span>
+          <h2>Experience</h2>
+        </div>
+
+        <div class="section-content">
+          <div class="timeline-list">
+            <article class="timeline-entry reveal-item">
+              <div class="entry-aside">
+                <span class="entry-date">2026</span>
+                <span class="subtle-badge">Release QA</span>
+              </div>
+              <div class="entry-main">
+                <div class="entry-header">
+                  <h3>QA Engineer</h3>
+                  <span class="entry-org">Carlton Leisure</span>
+                </div>
+                <ul class="editorial-bullets" role="list">
+                  <li>Performed manual and functional testing of the Carlton Leisure travel platform ahead of scheduled releases.</li>
+                  <li>Collaborated with cross-functional teams to identify, document, and resolve issues prior to production deployment.</li>
+                </ul>
+                <div class="quiet-tags">
+                  <span>Manual Testing</span>
+                  <span>Functional Verification</span>
+                  <span>Pre-Release Sign-Off</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="timeline-entry reveal-item">
+              <div class="entry-aside">
+                <span class="entry-date">2025 — 2026</span>
+                <span class="subtle-badge">Playwright &amp; Manual</span>
+              </div>
+              <div class="entry-main">
+                <div class="entry-header">
+                  <h3>QA Engineer</h3>
+                  <span class="entry-org">One Data Software Solutions</span>
+                </div>
+                <ul class="editorial-bullets" role="list">
+                  <li>Carried out manual and functional testing on client software projects, including <strong>HireOne</strong> and <strong>Nexzops</strong>.</li>
+                  <li>Built and ran automated test cases for the <strong>Nexzops</strong> project using <strong>Playwright</strong> to improve test coverage and turnaround time.</li>
+                  <li>Logged and tracked defects in <strong>Jira</strong>, working closely with developers through to resolution and release sign-off.</li>
+                </ul>
+                <div class="quiet-tags">
+                  <span>Playwright</span>
+                  <span>Jira</span>
+                  <span>HireOne</span>
+                  <span>Nexzops</span>
+                  <span>Functional Testing</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / TECHNICAL EXPERTISE -->
+    <section id="expertise" class="editorial-section">
+      <div class="container swiss-grid">
+        <div class="section-index">
+          <span class="index-num">03</span>
+          <h2>Expertise</h2>
+        </div>
+
+        <div class="section-content">
+          <div class="expertise-rows">
+            <div class="expertise-group">
+              <h3 class="group-label">Testing &amp; QA</h3>
+              <ul class="clean-chip-list" role="list">
+                <li class="chip-featured">Manual Testing</li>
+                <li class="chip-featured">Functional Testing</li>
+                <li class="chip-featured">Test Automation (Playwright)</li>
+                <li class="chip-featured">Selenium</li>
+                <li class="chip-featured">GitHub Copilot</li>
+                <li class="chip-featured">Jira Defect Tracking</li>
+                <li>Regression &amp; Smoke Testing</li>
+                <li>Boundary &amp; Edge-Case Analysis</li>
+                <li>Release Sign-Off</li>
+              </ul>
+            </div>
+
+            <div class="expertise-group">
+              <h3 class="group-label">Programming &amp; Web</h3>
+              <ul class="clean-chip-list" role="list">
+                <li>JavaScript</li>
+                <li>Java</li>
+                <li>Python</li>
+                <li>C#</li>
+                <li>Angular</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>SQL Databases</li>
+              </ul>
+            </div>
+
+            <div class="expertise-group">
+              <h3 class="group-label">Languages</h3>
+              <ul class="clean-chip-list" role="list">
+                <li>English — Professional</li>
+                <li>Sinhala (<span lang="si">සිංහල</span>) — Native</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / SELECTED PROJECTS -->
+    <section id="projects" class="editorial-section">
+      <div class="container swiss-grid">
+        <div class="section-index">
+          <span class="index-num">04</span>
+          <h2>Key Projects</h2>
+          <p class="index-note">Click any project to inspect its QA verification focus.</p>
+        </div>
+
+        <div class="section-content">
+          <div class="segmented-filter" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="seg-btn active" data-filter="all" aria-pressed="true">All (5)</button>
+            <button type="button" class="seg-btn" data-filter="web" aria-pressed="false">Web &amp; UI</button>
+            <button type="button" class="seg-btn" data-filter="data" aria-pressed="false">Data &amp; Systems</button>
+            <button type="button" class="seg-btn" data-filter="iot" aria-pressed="false">IoT</button>
+          </div>
+
+          <div class="project-index" id="projects-grid">
+            <article class="project-row reveal-item" data-category="iot">
+              <div class="project-row-body">
+                <div class="project-row-top">
+                  <span class="project-num">01</span>
+                  <h3>Automated Data Storing System</h3>
+                  <span class="project-tech">IoT Devices</span>
+                </div>
+                <p class="project-desc">Real-time monitoring tool for tracking a fish tank’s environmental conditions using connected IoT sensors.</p>
+                <p class="project-qa-note">
+                  <span class="qa-note-tag">Verification lens</span>
+                  Sensor threshold alerts, continuous telemetry stability &amp; timestamp accuracy.
+                </p>
+              </div>
+              <button type="button" class="inspect-link project-inspect-btn" data-project="iot-system">
+                QA Notes <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-row reveal-item" data-category="web">
+              <div class="project-row-body">
+                <div class="project-row-top">
+                  <span class="project-num">02</span>
+                  <h3>Library Book Ordering System</h3>
+                  <span class="project-tech">Angular</span>
+                </div>
+                <p class="project-desc">Web application built to streamline catalog browsing, book management, and ordering workflows for libraries.</p>
+                <p class="project-qa-note">
+                  <span class="qa-note-tag">Verification lens</span>
+                  Reactive form validation, order state consistency &amp; catalog search edge cases.
+                </p>
+              </div>
+              <button type="button" class="inspect-link project-inspect-btn" data-project="library-angular">
+                QA Notes <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-row reveal-item" data-category="data">
+              <div class="project-row-body">
+                <div class="project-row-top">
+                  <span class="project-num">03</span>
+                  <h3>Student Management System</h3>
+                  <span class="project-tech">SQL Database</span>
+                </div>
+                <p class="project-desc">Database-driven system engineered for managing student records and enrollments within an academic institution.</p>
+                <p class="project-qa-note">
+                  <span class="qa-note-tag">Verification lens</span>
+                  Relational integrity, duplicate ID constraints &amp; CRUD query validation.
+                </p>
+              </div>
+              <button type="button" class="inspect-link project-inspect-btn" data-project="student-sql">
+                QA Notes <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-row reveal-item" data-category="data">
+              <div class="project-row-body">
+                <div class="project-row-top">
+                  <span class="project-num">04</span>
+                  <h3>Warehouse Management System</h3>
+                  <span class="project-tech">Enterprise App</span>
+                </div>
+                <p class="project-desc">Application designed for viewing, tracking, and managing item inventory information across a warehouse.</p>
+                <p class="project-qa-note">
+                  <span class="qa-note-tag">Verification lens</span>
+                  Zero/negative stock boundary rules, SKU lookup accuracy &amp; stock update logs.
+                </p>
+              </div>
+              <button type="button" class="inspect-link project-inspect-btn" data-project="warehouse-app">
+                QA Notes <span aria-hidden="true">→</span>
+              </button>
+            </article>
+
+            <article class="project-row reveal-item" data-category="web">
+              <div class="project-row-body">
+                <div class="project-row-top">
+                  <span class="project-num">05</span>
+                  <h3>Hotel Website</h3>
+                  <span class="project-tech">Java</span>
+                </div>
+                <p class="project-desc">Designed and developed a hospitality website presenting accommodations, amenities, and guest booking inquiries.</p>
+                <p class="project-qa-note">
+                  <span class="qa-note-tag">Verification lens</span>
+                  Cross-viewport layout fidelity, inquiry validation &amp; navigation accessibility.
+                </p>
+              </div>
+              <button type="button" class="inspect-link project-inspect-btn" data-project="hotel-java">
+                QA Notes <span aria-hidden="true">→</span>
+              </button>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / EDUCATION & REFERENCES -->
+    <section id="education" class="editorial-section">
+      <div class="container swiss-grid">
+        <div class="section-index">
+          <span class="index-num">05</span>
+          <h2>Education &amp; References</h2>
+        </div>
+
+        <div class="section-content credentials-columns">
+          <div class="cred-col">
+            <h3 class="sub-eyebrow">Academic Background</h3>
+
+            <article class="cred-item">
+              <span class="cred-year">2020 — 2023</span>
+              <h4>BSc (Hons) Software Engineering</h4>
+              <p>University of Plymouth, via NSBM Green University</p>
+              <span class="honours-note">Second Class Honours</span>
+            </article>
+
+            <article class="cred-item">
+              <span class="cred-year">2017</span>
+              <h4>G.C.E. Advanced Level</h4>
+              <p>Ginigathena Central College</p>
+            </article>
+
+            <article class="cred-item">
+              <span class="cred-year">2014</span>
+              <h4>G.C.E. Ordinary Level</h4>
+              <p>Ginigathena Central College</p>
+            </article>
+          </div>
+
+          <div class="cred-col">
+            <h3 class="sub-eyebrow">Academic References</h3>
+
+            <article class="cred-item">
+              <h4>Mrs. Pavithra Subasinghe</h4>
+              <p>Senior Lecturer · NSBM Green University</p>
+              <a href="tel:+94776181390" class="cred-link">0776181390</a>
+            </article>
+
+            <article class="cred-item">
+              <h4>Mr. Mohamed Safraz</h4>
+              <p>Senior Lecturer · NSBM Green University</p>
+              <a href="tel:+94773512845" class="cred-link">0773512845</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / CONTACT -->
+    <section id="contact" class="editorial-section contact-section">
+      <div class="container swiss-grid">
+        <div class="section-index">
+          <span class="index-num">06</span>
+          <h2>Contact</h2>
+        </div>
+
+        <div class="section-content contact-split">
+          <div class="contact-lead-col">
+            <h3 class="contact-serif-heading">
+              Ready to contribute to <em>quality-driven</em> software delivery.
+            </h3>
+            <p class="contact-copy">
+              Available for Software Quality Assurance Engineer opportunities involving manual testing, functional verification, Playwright &amp; Selenium test automation, and Copilot-assisted QA workflows.
+            </p>
+
+            <dl class="direct-details">
+              <div>
+                <dt>Email</dt>
+                <dd>
+                  <a href="mailto:sanduniwidurangika@gmail.com">sanduniwidurangika@gmail.com</a>
+                  <button type="button" class="inline-copy-btn copy-email-btn" data-email="sanduniwidurangika@gmail.com">Copy</button>
+                </dd>
+              </div>
+              <div>
+                <dt>Phone</dt>
+                <dd><a href="tel:+94775616391">0775616391</a></dd>
+              </div>
+              <div>
+                <dt>Elsewhere</dt>
+                <dd class="social-inline">
+                  <a href="https://www.linkedin.com/in/sanduni-wijenayaka-508594216/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                  <a href="https://github.com/aswwijenayaka" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <form id="contact-form" class="minimal-form" novalidate>
+            <p class="form-caption" id="contact-form-hint">Send a direct note</p>
+
+            <div class="form-field">
+              <label for="sender-name">Name</label>
+              <input id="sender-name" name="name" type="text" autocomplete="name" required placeholder="Your name">
+            </div>
+
+            <div class="form-field">
+              <label for="sender-email">Email</label>
+              <input id="sender-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" aria-describedby="contact-form-hint" required placeholder="Hello Sanduni, we would love to connect regarding a QA role..."></textarea>
+            </div>
+
+            <p id="form-error-msg" class="form-error" role="alert" hidden></p>
+
+            <div class="form-buttons">
+              <button type="submit" class="btn-pill btn-ink">Send via Email</button>
+              <button type="button" id="copy-message-btn" class="btn-pill btn-outline">Copy Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bar">
+      <span>© 2026 Sanduni Wijenayake</span>
+      <span>Software Quality Assurance Engineer · Sri Lanka</span>
+      <a href="#top" class="back-top-link">Top ↑</a>
+    </div>
+  </footer>
+
+  <!-- CLEAN EDITORIAL DIALOG: PROJECT QA VERIFICATION SHEET -->
+  <dialog id="project-dialog" closedby="any" aria-labelledby="project-dialog-title" class="editorial-dialog">
+    <div class="dialog-sheet">
+      <div class="dialog-meta-bar">
+        <span id="project-dialog-stack" class="subtle-badge">Technology</span>
+        <form method="dialog">
+          <button type="submit" value="cancel" class="close-btn" aria-label="Close project details" autofocus>
+            <span aria-hidden="true">✕</span>
+          </button>
+        </form>
+      </div>
+
+      <h1 id="project-dialog-title" class="dialog-serif-title">Project Title</h1>
+      <p id="project-dialog-overview" class="dialog-lead"></p>
+
+      <div class="dialog-checks-wrap">
+        <h2 class="dialog-section-label">Key Quality &amp; Verification Checks</h2>
+        <ul id="project-dialog-scenarios" class="editorial-bullets" role="list"></ul>
+      </div>
+
+      <div class="dialog-footer">
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-pill btn-ink">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
