@@ -1,0 +1,15 @@
+{
+  "name": "sanduni-wijenayake-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Software Quality Assurance Engineer portfolio for Sanduni Wijenayake",
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "build": "echo 'Static site ready for deployment'",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.51.0"
+  }
+}
