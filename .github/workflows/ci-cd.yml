@@ -43,6 +43,7 @@ jobs:
       VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID || 'team_FmRrGBJ93JR0VQqmXhaMN0hx' }}
       VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID || 'prj_gighH2BVDZ1a3LcIyydstJsKtLCf' }}
       VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+      RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -64,10 +65,14 @@ jobs:
       - name: Deploy Directly to Vercel
         if: steps.check_secrets.outputs.has_token == 'true'
         run: |
+          ENV_ARGS=()
+          if [ -n "$RESEND_API_KEY" ]; then
+            ENV_ARGS+=(--env "RESEND_API_KEY=$RESEND_API_KEY")
+          fi
           if [ "${{ github.ref }}" == "refs/heads/main" ] && [ "${{ github.event_name }}" == "push" ]; then
-            URL=$(vercel deploy --prod --yes --token="$VERCEL_TOKEN")
+            URL=$(vercel deploy --prod --yes --token="$VERCEL_TOKEN" "${ENV_ARGS[@]}")
             echo "Deployed Production URL: $URL"
           else
-            URL=$(vercel deploy --yes --token="$VERCEL_TOKEN")
+            URL=$(vercel deploy --yes --token="$VERCEL_TOKEN" "${ENV_ARGS[@]}")
             echo "Deployed Preview URL: $URL"
           fi
